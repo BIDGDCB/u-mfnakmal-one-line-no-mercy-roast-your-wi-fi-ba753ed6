@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Write the competition entry to /output/entry.txt (or argv[1])."""
+"""Write the competition entry to /output/entry.txt (or argv[1]).
+
+Revision: roast re-checked as one line inside the character gate.
+"""
 import os
 import sys
 
